@@ -1,16 +1,28 @@
-## Hi there 👋
+# Hi, I'm Eduard
 
-<!--
-**MrSatisfactionGuy/MrSatisfactionGuy** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Software Developer with 3+ years of professional experience and a completed apprenticeship as **Fachinformatiker für Anwendungsentwicklung (IHK)**.
 
-Here are some ideas to get you started:
+I mainly work on backend systems using **C# / .NET** and enjoy building reliable APIs, microservices and developer tooling.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Experience
+
+During my professional work I focused on:
+
+- Developing APIs and Webservices using .NET / C#
+- Designing and implementing Microservices
+- Containerizing applications using Docker
+- Monitoring container environments
+- Developing backup & restore solutions for MongoDB
+- Software testing and test automation
+- DevOps tasks and GitLab administration
+
+## Tech Stack
+
+- C#
+- .NET
+- Java
+- Docker
+- MongoDB
+- REST APIs
+- Git / GitLab
+- SQL
